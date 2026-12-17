@@ -1,0 +1,118 @@
+{
+  "acertos": 10,
+  "total": 11,
+  "taxa_acerto": 90.9,
+  "tokens_total": 60026,
+  "casos": [
+    {
+      "id": "receita_2025",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 7443,
+      "segundos": 8.77
+    },
+    {
+      "id": "pior_transportadora",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 4071,
+      "segundos": 7.15
+    },
+    {
+      "id": "clientes_classe_a",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 3962,
+      "segundos": 6.89
+    },
+    {
+      "id": "regiao_maior_receita",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 5924,
+      "segundos": 15.03
+    },
+    {
+      "id": "pedidos_abertos",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 6917,
+      "segundos": 10.11
+    },
+    {
+      "id": "ticket_canal",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 6057,
+      "segundos": 13.86
+    },
+    {
+      "id": "otif_2026",
+      "pergunta": "...",
+      "passou": false,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 3449,
+      "segundos": 12.23
+    },
+    {
+      "id": "familia_sudeste",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 7235,
+      "segundos": 13.65
+    },
+    {
+      "id": "cancelados_2026",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 6503,
+      "segundos": 10.09
+    },
+    {
+      "id": "carteira_atrasada",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 3879,
+      "segundos": 13.73
+    },
+    {
+      "id": "fora_escopo_margem",
+      "pergunta": "...",
+      "passou": true,
+      "resposta": "...",
+      "sql_agente": "...",
+      "passos": 2,
+      "tokens": 4586,
+      "segundos": 13.87
+    }
+  ]
+}
