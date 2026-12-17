@@ -1,6 +1,6 @@
 # Painel de qualidade dos agentes
 
-Eu tenho dois agentes no portfólio: o [agente-sql-vendas](../agente-sql-vendas), que responde perguntas de vendas em SQL, e o [pedido-email-n8n](../pedido-email-n8n), que lê e-mail de pedido e lança no ERP. Os dois têm um conjunto de casos de avaliação. Só que rodar a avaliação uma vez não diz muito. O que eu queria ver é como acerto, custo e tempo mudam de uma versão para outra, e ser avisado quando uma mudança de prompt ou de modelo piora alguma coisa.
+Eu tenho dois agentes no portfólio: o [agente-sql-vendas](https://github.com/Totishuro/agente-sql-vendas), que responde perguntas de vendas em SQL, e o [pedido-email-n8n](https://github.com/Totishuro/pedido-email-n8n), que lê e-mail de pedido e lança no ERP. Os dois têm um conjunto de casos de avaliação. Só que rodar a avaliação uma vez não diz muito. O que eu queria ver é como acerto, custo e tempo mudam de uma versão para outra, e ser avisado quando uma mudança de prompt ou de modelo piora alguma coisa.
 
 Este projeto guarda cada rodada de avaliação num SQLite, gera um painel em HTML e tem um comando `checar` que sai com erro quando a última rodada regrediu, para travar o CI.
 
